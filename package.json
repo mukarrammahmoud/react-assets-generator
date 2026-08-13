@@ -1,0 +1,13 @@
+{
+  "name": "react-assets-generator",
+  "private": true,
+  "scripts": {
+    "prepare": "husky",
+    "build": "npm run build --prefix cli",
+    "test": "npm run test --prefix cli",
+    "verify": "npm run verify --prefix cli"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}
