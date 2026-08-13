@@ -34,13 +34,13 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/mukarrammahmoud/react-assets-gen.git",
+    "url": "https://github.com/mukarrammahmoud/react-assets-generator.git",
     "directory": "cli"
   },
   "bugs": {
-    "url": "https://github.com/mukarrammahmoud/react-assets-gen/issues"
+    "url": "https://github.com/mukarrammahmoud/react-assets-generator/issues"
   },
-  "homepage": "https://github.com/mukarrammahmoud/react-assets-gen#readme",
+  "homepage": "https://github.com/mukarrammahmoud/react-assets-generator#readme",
   "author": "Mukarram Mahmoud",
   "license": "MIT",
   "engines": {
